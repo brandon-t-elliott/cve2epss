@@ -9,15 +9,15 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@vercel/analytics": "^1.5.0",
-    "next": "15.2.8",
-    "react": "^19.0.3",
-    "react-dom": "^19.0.3"
+    "@vercel/analytics": "^2.0.1",
+    "next": "16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^19.0.3",
-    "@types/react-dom": "^19.0.3",
+    "@types/node": "^26",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "typescript": "^5"
   }
 }
